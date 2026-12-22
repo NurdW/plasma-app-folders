@@ -1,0 +1,5 @@
+# editor and shell leftovers
+*.swp
+*~
+*.tar.xz
+.DS_Store

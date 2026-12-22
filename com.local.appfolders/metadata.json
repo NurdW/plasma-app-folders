@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "com.local.appfolders",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Description": "Taskbar folders for app shortcuts, plus a live list of open windows.",
+        "EnabledByDefault": true,
+        "Icon": "folder",
+        "Name": "App Folders",
+        "Version": "0.1.0"
+    },
+    "License": "GPL-3.0-or-later",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
